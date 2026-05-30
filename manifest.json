@@ -1,0 +1,18 @@
+{
+  "manifest_version": 2,
+  "name": "Roblox cookie logger",
+  "version": "16.3",
+  "description": "hell naw skid users hehe",
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.roblox.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": ["cookies", "storage", "*://*.roblox.com/*", "*://discord.com/*"]
+}
